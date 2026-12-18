@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Gravity Glitch</string>
+    <string name="title_gravity">GRAVITY</string>
+    <string name="title_glitch">GLITCH</string>
+    <string name="subtitle_tagline">FLIP POLARITY // SURVIVE THE ANOMALY</string>
+    <string name="action_initialize">INITIALIZE RUN</string>
+    <string name="action_retry">REBOOT RUN</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_menu">MAIN TERMINAL</string>
+    <string name="label_best_score">BEST</string>
+    <string name="label_runs">RUNS</string>
+    <string name="label_new_record">NEW RECORD</string>
+    <string name="label_paused">SYSTEM PAUSED</string>
+    <string name="label_system_crash">SIGNAL LOST</string>
+    <string name="label_tap_to_flip">TAP ANYWHERE TO FLIP GRAVITY</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_sound_on">Mute synth audio</string>
+    <string name="cd_sound_off">Enable synth audio</string>
+    <string name="cd_haptics_on">Disable haptics</string>
+    <string name="cd_haptics_off">Enable haptics</string>
+    <string name="cd_shield_active">Phase shield active</string>
+</resources>

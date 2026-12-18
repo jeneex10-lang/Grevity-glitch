@@ -1,0 +1,6 @@
+{
+  "name": "Gravity Glitch",
+  "description": "A fast-paced neon cyberpunk gravity-flipping arcade runner with glitch hazards and combo multipliers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
